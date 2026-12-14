@@ -27,14 +27,16 @@ This has a direct, non-cosmetic consequence: **any surface that renders live inv
 
 ## Product Purpose
 
-A UK peer-to-peer marketplace for secondhand books. Sellers turn read books into money with far less friction than trade-in services or hand-listing on general marketplaces; buyers get specific secondhand titles with tracked delivery and buyer protection. Success means a liquid two-sided marketplace with aggressive share capture in UK secondhand books.
+A UK peer-to-peer marketplace for secondhand books. Sellers list read books with far less effort than trade-in services or hand-listing on general marketplaces; buyers get specific secondhand titles with tracked delivery and buyer protection.
+
+**Patient selling — confirmed 2026-12-14.** The speed is in the listing, not the selling. Books typically sit for weeks or months before they sell, and sellers must be told so up front, at signup and on the homepage, never in small print. Sell Your Shelf is for people happy to keep books on their shelf until a reader buys them, in exchange for a better price than a buyback app (Ziffit, WeBuyBooks). Anyone who wants books gone fast should be pointed at a buyback app without embarrassment. Retire copy that promises speed of sale or cash ("in seconds", "turn into cash", "never been this lazy"). Speed claims about scanning and listing stay. Do not publish time-to-sell or price-comparison figures until they come from real sales data. Success means a liquid two-sided marketplace with aggressive share capture in UK secondhand books.
 
 ## Positioning
 
 A marketplace platform in the Vinted mould — peer-to-peer, not a reseller or a warehouse. Differentiators, in confirmed priority order:
 
 1. **AI shelf scanning.** Point a camera at a shelf; roughly 30 books identified in about 90 seconds, with prices suggested from live market data. This is the hook that drives app downloads and converts curiosity into supply. It is the highest-priority claim.
-2. **Seller economics.** Sellers keep meaningfully more per book than trade-in services, which pay pennies. Pricing is deliberately aggressive to win market share.
+2. **Seller economics, in exchange for patience.** Sellers keep meaningfully more per book than trade-in services, which pay instantly but little. The trade-off is time, and the product says so. Pricing is deliberately aggressive to win market share.
 3. **Shared and curated shelves.** The `/[username]` shelves and bundles turn sellers into browsable identities — buying from a person's taste rather than a warehouse. A later community play that supports the brand rather than driving acquisition today.
 
 ## Operating Context

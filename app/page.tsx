@@ -159,12 +159,12 @@ export default async function Home() {
             </span>
 
             <h1 className="sy-display sl-h1">
-              Scan your shelf.<br />
-              Watch it turn to cash.
+              List your shelf in 90 seconds.<br />
+              Let it sell in its own time.
             </h1>
 
             <p className="sl-lede">
-              Point your camera at your bookcase. We identify every book, price it, and list it — about 30 books in 90 seconds.
+              Point your camera at your bookcase and we identify, price and list every book. They stay on your shelf until a reader buys one. That can take weeks or months, and it pays better than a buyback quote.
             </p>
 
             <div style={{ margin: '30px 0 0' }}>
@@ -229,7 +229,6 @@ export default async function Home() {
       {/* ===== VERIFICATION STRIP ===== */}
       <section className="sl-verify">
         <div className="sl-verify-inner">
-          <span><b className="sy-figure">4.8 / 5</b> App Store rating</span>
           <span><b className="sy-figure">{formatCount(liveCount)}</b> books listed</span>
           <span><b>Stripe</b> secure payments</span>
           <span><b>14 days</b> buyer protection</span>
@@ -239,12 +238,12 @@ export default async function Home() {
       {/* ===== THREE STEPS ===== */}
       <section className="sl-sheetband">
         <div className="sl-wrap">
-          <h2 className="sy-display sl-h2">Selling books has never been this lazy</h2>
+          <h2 className="sy-display sl-h2">Quick to list. Patient to sell.</h2>
           <div className="sl-steps">
             {[
               { n: '01', t: 'Scan your shelf', d: 'Pan your camera across the spines. Our AI reads every title in real time — about 30 books in 90 seconds.' },
               { n: '02', t: 'Review & price', d: 'We check live market data and suggest a fair price for each book. Accept it, or set your own — you’re in control.' },
-              { n: '03', t: 'Ship & get paid', d: `${DROP_OFF_LINE_SHORT} The £2.50 label is paid by the buyer, and cash lands once it’s delivered.` },
+              { n: '03', t: 'Wait, then ship', d: `Your books stay on your shelf until someone buys one, often months later. When one sells we tell you. ${DROP_OFF_LINE_SHORT} The buyer pays the £2.50 label, and you’re paid once it’s delivered.` },
             ].map((s) => (
               <div key={s.n} className="sl-step">
                 <span className="sl-stepnum sy-figure">{s.n}</span>
@@ -252,6 +251,23 @@ export default async function Home() {
                 <p>{s.d}</p>
               </div>
             ))}
+          </div>
+        </div>
+      </section>
+
+      {/* ===== WHO IT'S FOR — the trade-off, said plainly ===== */}
+      <section className="sl-fit">
+        <div className="sl-wrap">
+          <h2 className="sy-display sl-h2">Is this the right way to sell your books?</h2>
+          <div className="sl-fit-cols">
+            <div className="sl-fit-col">
+              <h3 className="sy-display sl-h3">Need them gone this week?</h3>
+              <p>Use a buyback app such as Ziffit or WeBuyBooks. They quote instantly and collect the lot. You’ll usually get less per book, but the shelf is clear by Friday.</p>
+            </div>
+            <div className="sl-fit-col is-us">
+              <h3 className="sy-display sl-h3">Happy to wait for a better price?</h3>
+              <p>List them here and keep them on your shelf. Readers find them over weeks and months, you keep more of each sale, and you can take a book down at any time.</p>
+            </div>
           </div>
         </div>
       </section>
@@ -297,9 +313,9 @@ export default async function Home() {
       <section className="sl-wrap sl-cta-wrap">
         <div className="sl-cta">
           <h2 className="sy-display sl-h2" style={{ color: '#fff' }}>
-            Your next chapter starts<br />with a clear shelf.
+            List it tonight.<br />Let readers find it.
           </h2>
-          <p>Download the app, scan your shelf, and watch your books turn into cash.</p>
+          <p>Download the app, scan your shelf, and carry on reading. We’ll tell you when something sells.</p>
           <div style={{ display: 'flex', justifyContent: 'center' }}>
             <AppBadges utm={{ source: 'homepage', medium: 'final_cta', campaign: 'get_the_app' }} size="md" layout="auto" align="center" />
           </div>
@@ -388,6 +404,13 @@ export default async function Home() {
           color: var(--color-ink); margin: 0 0 48px;
         }
         .sl-h3 { font-family: var(--font-display); font-weight: 600; text-transform: none; font-size: 21px; margin: 16px 0 10px; color: var(--color-ink); letter-spacing: -0.008em; }
+        .sl-fit { background: var(--color-paper); padding: 88px 0; border-top: 1px solid var(--color-rule); }
+        .sl-fit-cols { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; margin-top: 36px; }
+        .sl-fit-col { padding: 32px; border: 1px solid var(--color-rule); border-radius: 14px; background: var(--color-sheet); }
+        .sl-fit-col p { color: var(--color-ink-soft); font-size: 16px; line-height: 1.64; margin: 12px 0 0; max-width: 62ch; }
+        .sl-fit-col .sl-h3 { margin-top: 0; }
+        .sl-fit-col.is-us { border-color: var(--color-ground); background: var(--color-paper-warm); }
+        @media (max-width: 760px) { .sl-fit { padding: 64px 0; } .sl-fit-cols { grid-template-columns: 1fr; } .sl-fit-col { padding: 24px; } }
         .sl-steps { display: grid; grid-template-columns: repeat(3, 1fr); gap: 44px; border: 0; }
         .sl-step { padding: 0; border: 0; }
         .sl-step p { color: var(--color-ink-soft); font-size: 15px; line-height: 1.64; margin: 0; }
