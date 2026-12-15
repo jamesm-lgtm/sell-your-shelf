@@ -142,7 +142,9 @@ export default async function Home() {
 
   // The metering panel reads real listings. Its total is the honest sum of
   // exactly the rows shown — a measurement, never a claim about a shelf.
-  const meterRows = liveBooks.slice(0, 5)
+  // Gated like the grid: a 75p row beside "pays better than a buyback
+  // quote" undercuts the claim it sits next to.
+  const meterRows = gridBooks.slice(0, 5)
   const meterTotal = meterRows.reduce((sum, b) => sum + b.price, 0)
 
   return (
@@ -159,8 +161,8 @@ export default async function Home() {
             </span>
 
             <h1 className="sy-display sl-h1">
-              List your shelf in 90 seconds.<br />
-              Let it sell in its own time.
+              List in 90 seconds.<br />
+              Sell in good time.
             </h1>
 
             <p className="sl-lede">
@@ -243,7 +245,7 @@ export default async function Home() {
             {[
               { n: '01', t: 'Scan your shelf', d: 'Pan your camera across the spines. Our AI reads every title in real time — about 30 books in 90 seconds.' },
               { n: '02', t: 'Review & price', d: 'We check live market data and suggest a fair price for each book. Accept it, or set your own — you’re in control.' },
-              { n: '03', t: 'Wait, then ship', d: `Your books stay on your shelf until someone buys one, often months later. When one sells we tell you. ${DROP_OFF_LINE_SHORT} The buyer pays the £2.50 label, and you’re paid once it’s delivered.` },
+              { n: '03', t: 'Wait, then ship', d: `Your books stay put, often for months. When one sells, we tell you. ${DROP_OFF_LINE_SHORT} You’re paid once it’s delivered.` },
             ].map((s) => (
               <div key={s.n} className="sl-step">
                 <span className="sl-stepnum sy-figure">{s.n}</span>
