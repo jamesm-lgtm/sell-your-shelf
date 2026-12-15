@@ -35,13 +35,13 @@ export const metadata: Metadata = {
   alternates: {
     canonical: './',
   },
-  title: "Sell Your Shelf — Turn your bookshelf into cash",
-  description: "Scan your bookshelf in 90 seconds. Our AI identifies each book, prices it fairly, and connects you with readers. Keep £2-4 per book instead of pennies from trade-in services.",
+  title: "Sell Your Shelf — List your books in 90 seconds, sell them for more",
+  description: "Scan your bookshelf and list every book in about 90 seconds. The books stay on your shelf until a reader buys one, which can take weeks or months. Typically £2–4 per book, more than most buyback quotes.",
   keywords: ["sell books", "secondhand books", "book marketplace", "sell used books UK"],
   authors: [{ name: "Sell Your Shelf Limited" }],
   openGraph: {
-    title: "Sell Your Shelf — Turn your bookshelf into cash",
-    description: "Scan your bookshelf in 90 seconds. Our AI identifies each book, prices it fairly, and connects you with readers.",
+    title: "Sell Your Shelf — List your books in 90 seconds, sell them for more",
+    description: "List a whole shelf in about 90 seconds. Your books stay put until a reader buys one. Slower than a buyback app, and better paid.",
     url: "https://www.sellyourshelf.com",
     siteName: "Sell Your Shelf",
     locale: "en_GB",
@@ -49,8 +49,8 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Sell Your Shelf — Turn your bookshelf into cash",
-    description: "Scan your bookshelf in 90 seconds. Our AI identifies each book, prices it fairly, and connects you with readers.",
+    title: "Sell Your Shelf — List your books in 90 seconds, sell them for more",
+    description: "List a whole shelf in about 90 seconds. Your books stay put until a reader buys one. Slower than a buyback app, and better paid.",
   },
   icons: {
     icon: "/favicon.ico",
