@@ -180,17 +180,17 @@ export default function CheckoutForm({ listing }: Props) {
     setEmailChecking(true)
     const timer = setTimeout(async () => {
       try {
-        const res = await fetch(
-          `${SUPABASE_URL}/rest/v1/users?select=id&email=eq.${encodeURIComponent(email)}&limit=1`,
-          {
-            headers: {
-              'apikey': SUPABASE_ANON_KEY,
-              'Authorization': `Bearer ${SUPABASE_ANON_KEY}`,
-            },
-          }
-        )
-        const data = await res.json()
-        setIsExistingUser(Array.isArray(data) && data.length > 0)
+        const res = await fetch(`${SUPABASE_URL}/rest/v1/rpc/email_has_account`, {
+          method: 'POST',
+          headers: {
+            'Content-Type': 'application/json',
+            'apikey': SUPABASE_ANON_KEY,
+            'Authorization': `Bearer ${SUPABASE_ANON_KEY}`,
+          },
+          body: JSON.stringify({ p_email: email }),
+        })
+        if (!res.ok) throw new Error(`Email check failed: ${res.status}`)
+        setIsExistingUser((await res.json()) === true)
       } catch {
         setIsExistingUser(null)
       } finally {
